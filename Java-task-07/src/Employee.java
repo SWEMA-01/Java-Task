@@ -15,12 +15,25 @@ public class Employee {
         return id;
     }
 
+    public void setId(String id) {
+        this.id = id;
+    }
+
     public String getName() {
         return name;
     }
 
-    public int getSalary() {
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getSalary()
+    {
         return salary;
+    }
+
+    public void setSalary(int salary) {
+        this.salary = salary;
     }
 
     public int getAnnualSalary() {
